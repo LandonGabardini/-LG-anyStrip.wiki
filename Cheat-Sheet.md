@@ -22,7 +22,7 @@
 
 |Symbol(s)|Description|
 |:---:|---|
-|\\ |Include a folder outside of the current outfit folder. It can be used by multiple outfits.|
+|\\ |Include a folder outside of the current outfit folder. The included folder can be used by multiple outfits. It avoids having to use redundant copies of items and allows to quickly update items across all outfits, if necessary.|
 
 ```
 #RLV
