@@ -19,15 +19,15 @@ Add a 'Nude' folder at the lowest level (1) - more about that later. It may be e
 
 NOTE: Folders starting with the lowest number are never removed. The folder does not need to be called 'Nude' though, others names can be chosen.
 
-#RLV  
-|__Stripper outfits  
-    |__My first outfit.strip  
-    |   |__1 Nude  
-    |   |__2 Panties  
-    |   |__3 Bra  
-    |   |__4 Stockings  
-    |   |__5 Heels  
-    |__My second outfit.strip  
+- #RLV
+  - Stripper outfits
+    - My first outfit.strip
+      - 1 Nude
+      - 2 Panties
+      - 3 Bra
+      - 4 Stockings
+      - 5 Heels
+    - My second outfit.strip
 
 Copy and paste the individual clothing items (Mesh, BOM, whatever) into their corresponding folders.
 
@@ -35,18 +35,18 @@ IMPORTANT: In almost every case you'll want to copy and paste these items as LIN
 
 Now your setup may look something like the following:
 
-#RLV  
-|__Stripper outfits  
-    |__My first outfit.strip  
-    |   |__1 Nude  
-    |   |__2 Panties  
-    |           Lace Panties - white (link)  
-    |   |__3 Bra  
-    |           Lace Bra - white (link)  
-    |   |__4 Stockings  
-    |           Stockings - white (link)  
-    |   |__5 Heels  
-    |           Heels- white (link)  
-    |__My second outfit.strip  
+- #RLV
+  - Stripper outfits
+    - My first outfit.strip
+      - 1 Nude
+      - 2 Panties
+        - Lace Panties - white (link)
+      - 3 Bra
+        - Lace Bra - white (link)
+      - 4 Stockings
+        - Stockings - white (link)
+      - 5 Heels
+        - Heels- white (link)
+    - My second outfit.strip
 
 Congratulations, you've completed the first and most difficult step of setting up your first strippable outfit! On to the next step - the [LG] anyStrip itself.
