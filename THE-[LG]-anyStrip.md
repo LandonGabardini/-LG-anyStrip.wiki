@@ -2,14 +2,14 @@ The [LG] anyStrip is a simple object, which turns transparent once attached to y
 
 Concerning the placement inside your inventory, the [LG] anyStrip must not necessarily be located within your #RLV folder itself. Where you place the gadget in your inventory does affect how it works, so please take a quick look at these explanations: 
 
-a.) when located in your inventory outside the #RLV folder, the [LG] anyStrip's 'Load Outfit' feature will allow you browse your ENTIRE #RLV folder,
+1. when located in your inventory outside the #RLV folder, the [LG] anyStrip's 'Load Outfit' feature will allow you browse your ENTIRE #RLV folder,
 
-b.) when located inside a sub-folder in your #RLV folder, the [LG] anyStrip will allow to ONLY browse outfits within this folder and its sub-folders, and finally
+2. when located inside a sub-folder in your #RLV folder, the [LG] anyStrip will allow to ONLY browse outfits within this folder and its sub-folders, and finally
 
-c.) if located inside an outfit folder (the folder name ends in '.strip') it will ONLY load this one particular outfit. The 'Load Outfit' feature will not be available, somewhat similar to earlier versions (<3.0) of the [LG] anyStrip.
+3. if located inside an outfit folder (the folder name ends in '.strip') it will ONLY load this one particular outfit. The 'Load Outfit' feature will not be available, somewhat similar to earlier versions (<3.0) of the [LG] anyStrip.
 
 > [!NOTE]
-> Scenario 2.b) gives you a maximum of control about outfits to be managed and doesn't expose your entire #RLV folder.
+> Scenario 2. gives you a maximum of control about outfits to be managed and doesn't expose your entire #RLV folder.
 
 By default the 'Load Outfit' feature is only available to you. You can allow other user groups, such as members of your WHITELIST or even just anyone to load outfits, too. Please refer to chapter 3.4 to read more about the SETTINGS menu and user permissions.
 
