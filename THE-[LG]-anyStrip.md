@@ -1,5 +1,7 @@
 The [LG] anyStrip is a simple object, which turns transparent once attached to your body. It is per default attached to your spine and can be changed both in size and position.
 
+## INVENTORY PLACEMENT
+
 Concerning the placement inside your inventory, the [LG] anyStrip must not necessarily be located within your #RLV folder itself. Where you place the gadget in your inventory does affect how it works, so please take a quick look at these explanations: 
 
 1. when located in your inventory outside the #RLV folder, the [LG] anyStrip's 'Load Outfit' feature will allow you browse your ENTIRE #RLV folder,
