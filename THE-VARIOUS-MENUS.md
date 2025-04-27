@@ -1,4 +1,4 @@
-You can make the MAIN menu appear by clicking the invisible prim object attached to your body, or by using a typed command in local chat. For the latter, please refer to chapter 3.4 [PREFIX] & [CHANNEL] and COMMANDS further below.
+You can make the MAIN menu appear by clicking the invisible prim object attached to your body, or by using a typed command in local chat. For the latter, please refer to chapter [PREFIX, CHANNEL & COMMANDS](#prefix-channel--commands) further below.
 
 The menus are separated into four sections: MAIN, ACCESSORIES, OUTFITS and SETTINGS. You, as the wearer of the [LG] anyStrip have access to all menus. Other users may or may not have access depending on your setup, though the SETTINGS menu is off limits to everyone except you.
 
