@@ -12,11 +12,14 @@ Concerning the placement inside your inventory, the [LG] anyStrip must not neces
 
 > [!NOTE]
 > Scenario 2. gives you a maximum of control about outfits to be managed and doesn't expose your entire #RLV folder.
+## ACCESS
 
 By default the 'Load Outfit' feature is only available to you. You can allow other user groups, such as members of your WHITELIST or even just anyone to load outfits, too. Please refer to chapter 3.4 to read more about the SETTINGS menu and user permissions.
 
 > [!IMPORTANT]
 > For as long as you do not use the REPLACE CURRENT OUTFIT feature (see chapter 8), make sure you are in the nude when attaching the [LG] anyStrip.
+
+## ATTACH THE [LG] anyStrip
 
 Now attach the [LG] anyStrip. If you placed the item outside of an outfit folder (a folder where the folder name does not end in '.strip'), you're being presented with a menu to load an outfit. Otherwise the outfit in which the [LG] anyStrip is located will be worn automatically.
 
