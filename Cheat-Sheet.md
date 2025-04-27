@@ -4,7 +4,7 @@
 
 |Symbol(s)|Description|
 |:---:|---|
-|1-9|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|
+|1, 2, 3 ...|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|
 
 ```
 #RLV
