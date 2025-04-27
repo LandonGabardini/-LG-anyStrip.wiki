@@ -22,19 +22,22 @@ An outfit designed to work with the [LG] anyStrip removes and adds stages in a f
 
 As of version 4.5 any accessories folder without nested sub-folders may also show buttons ALL and/or NONE in the menu, to either add or remove all accessories in this folder at once.
 
-NOTE: For more information on how to set up accessories, please refer to chapter 4.) ACCESSORIES.
+> [!NOTE]
+> For more information on how to set up accessories, please refer to chapter 4.) ACCESSORIES.
 
 # LOAD OUTFIT
 
 Since version 3.0 the [LG] anyStrip supports loading other strippable outfits. Use this menu to change between your various outfits. Outfits become even more flexible and sophisticated when using the full set of features supported by the [LG] anyStrip - see chapter 4. and beyond.
 
-NOTE: When working with a large number of outfit folders, you may hit RLV limitations and a warning message may occur in local chat. You can sort sort your outfit folders into sub-folders, like "Dresses", "Skirts", "Swimwear" etc. to work around such limits.
+> [!NOTE]
+> When working with a large number of outfit folders, you may hit RLV limitations and a warning message may occur in local chat. You can sort sort your outfit folders into sub-folders, like "Dresses", "Skirts", "Swimwear" etc. to work around such limits.
 
 # SETTINGS
 
 The SETTINGS menu allows you to control who can use your [LG] anyStrip, what they can do and a few other settings. Use the WHITELIST menu to manage users with constant access to your [LG] anyStrip. The GUESTS menu is used to manage avatars with non-permanent access, either those you granted temporary access or when your device's user mode is set to PUBLIC. Avatars in your BLACKLIST menu are prevented from using the [LG] anyStrip.
 
-NOTE: Previous versions of the [LG] anyStrip required a notecard for some settings. As of version 4.0 the configuration notecard has been eliminated.
+> [!NOTE]
+> Previous versions of the [LG] anyStrip required a notecard for some settings. As of version 4.0 the configuration notecard has been eliminated.
 
 ## WHITELIST, GUESTS, BLACKLIST
 
@@ -82,11 +85,12 @@ If your [LG] anyStrip's user mode is set to NORMAL, a user clicking the invisibl
 
 If your gadget is set to PUBLIC, everyone - with the exception of people who've been blacklisted prior - can strip you. So you might want to be careful about this setting.
 
-*NOTE: Temporary access is granted UNTIL either
-    a. the item is detached,
-    b. 'Clear' is clicked in the SETTINGS > GUESTS menu,
-    c. a relog occurs or
-    d. you cross or teleport into another region
+> [!NOTE]
+> Temporary access is granted UNTIL either
+> - the item is detached,
+> - 'Clear' is clicked in the SETTINGS > GUESTS menu,
+> - a relog occurs or
+> - you cross or teleport into another region
 
 ## ACCESSORIES
 
@@ -102,7 +106,8 @@ Example: /2xymenu ==> channel 2, prefix 'xy' and command 'menu'
 
 where 'xy' is replaced by the first two letters of your username.
 
-ATTENTION: The default prefix is generated using your username - NOT your display name.
+> [!CAUTION]
+> The default prefix is generated using your username - NOT your display name.
 
 LIST OF COMMANDS:
 
