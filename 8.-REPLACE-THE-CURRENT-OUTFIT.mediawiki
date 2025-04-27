@@ -14,5 +14,21 @@ Eventually you'll realize it may be necessary to replace the currently worn outf
 > [!IMPORTANT]
 > Smaller issues may arise if the folder contains items that require a specific order of attaching them.
 
-> [!NOTE]
+> [!TIP]
 > As mentioned above, this feature, in combination with using folders across multiple outfits described in part II above, creates one of the greatest advantages of the [LG] anyStrip over other solutions.
+
+Consider maintaining your base avatar configurations in separate folders, then include them into an outfit with just a single line:
+
+```
+#RLV
+|__Bodies
+    |__Curvy
+        My Mesh Body (link)
+        My Mesh Head (link)
+        Skin (link)
+        Eyes (link)
+        ...
+|__Stripper outfits
+    |__My First Outfit.strip
+        |__1-* \Bodies\Curvy
+```
