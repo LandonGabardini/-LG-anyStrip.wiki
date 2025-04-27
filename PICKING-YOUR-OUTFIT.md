@@ -2,10 +2,10 @@ Your strippable outfit may consist of a number of different items, which will be
 
 A neat way to organize your [LG] anyStrip outfits is to create a base folder inside your #RLV folder (here called 'Stripper outfits'), which contains a sub-folder for each individual outfits. For the [LG] anyStrip to recognize a folder as a strippable oufit, it must contain the suffix '.strip' in the folder name, like so:
 
-#RLV  
-|__Stripper outfits  
-    |__My first outfit.strip  
-    |__My second outfit.strip  
+- #RLV
+  - Stripper outfits
+    - My first outfit.strip
+    - My second outfit.strip
 
 NOTE: Individual outfit folders (ending in '.strip') or outfit sub-folders which have a wave-symbol (~) as the first character of their name, are visible to YOU only. This may be helpful if you want to restrict access to special outfits, which may not be suitable for everyone to choose from.
 
