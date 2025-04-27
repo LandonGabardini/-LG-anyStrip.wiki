@@ -34,7 +34,7 @@
         |__...
 ```
 
-The above line `4 \Clothes\Evas Pants` would load the contents of the following folder
+The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pants` folder
 
 ```
 #RLV
