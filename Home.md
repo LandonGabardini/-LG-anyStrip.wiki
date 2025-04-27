@@ -23,7 +23,8 @@ Your unique strippable outfits need to be organized within your #RLV folder. If 
 
 https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/
 
-=== (tl;dr) == TOO LONG; DIDN'T READ ===
+> [!TIP]
+> tl;dr - TOO LONG, DIDN'T READ -
 
 # DO I NEED TO READ IT ALL?
 
