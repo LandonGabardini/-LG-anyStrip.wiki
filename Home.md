@@ -9,9 +9,8 @@ TABLE OF CONTENTS
 6. SHORTCUTS TO FREQUENTLY USED ITEMS
 7. STRIP MULTIPLE ITEMS PER STAGE
 8. REPLACE THE CURRENT OUTFIT
-
-A. TROUBLESHOOTING
-B. FREQUENTLY ASKED QUESTIONS
+9. TROUBLESHOOTING
+10. FREQUENTLY ASKED QUESTIONS
 
 Before we start, please note that to operate this gadget, you MUST activate RLV or RLVa in your viewer. If you don't know what RLV or RLVa is, if you're unsure whether your viewer supports it or how to activate it, please refer to the following information:
 
