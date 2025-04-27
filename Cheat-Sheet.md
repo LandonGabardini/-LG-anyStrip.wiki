@@ -1,0 +1,43 @@
+# Strip Layers
+
+|Symbol(s)|Description|
+|:---:|---|
+|1-9|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|
+
+```
+#RLV
+|__Stripper outfits
+    |__Example Outfit.strip
+        |__...
+        |__1 Nude
+        |__...
+        |__4 Pants
+            |__Evas - Pants (link)
+        |__...
+```
+
+|Symbol(s)|Description|
+|:---:|---|
+|\\ |Include a folder outside of the current outfit folder. It can be used by multiple outfits.|
+
+```
+#RLV
+|__Stripper outfits
+    |__Example Outfit.strip
+        |__...
+        |__4 \Clothes\Evas Pants
+            |__Evas - Pants (link)
+        |__...
+```
+
+The above line `4 \Clothes\Evas Pants` would load the contents of the following folder
+
+```
+#RLV
+|__...
+|__Clothes
+    |__...
+    |__Evas Pants
+        |__Evas - Pants (link)
+    |__...
+```
