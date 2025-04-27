@@ -88,7 +88,7 @@ If your gadget is set to PUBLIC, everyone - with the exception of people who've 
     c. a relog occurs or
     d. you cross or teleport into another region
 
-## ACCESSORIES SETTINGS
+## ACCESSORIES
 
 In the Accessories settings you can specify whether the actual Accessories dialog should initially display ALL accessories and accessories folders or whether it should show only currently WORN accessories. You can switch between the two views in the accessory menu afterwards.
 
