@@ -24,7 +24,7 @@
 |-|To avoid clipping - meaning one item of clothing seemingly poking through one above it - items can be attached/detached as part of the sequence.|[CLIPPING](./5.-HOW-TO-DEAL-WITH-CLIPPING)|
 
 ```
-#RLV
+TODO! #RLV
 |__Stripper outfits
     |__Example Outfit.strip
         |__...
