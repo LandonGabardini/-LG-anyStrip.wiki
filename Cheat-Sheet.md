@@ -1,5 +1,7 @@
 # Strip Layers
 
+## Stage Indicators 1-9
+
 |Symbol(s)|Description|
 |:---:|---|
 |1-9|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|
@@ -15,6 +17,8 @@
             |__Evas - Pants (link)
         |__...
 ```
+
+## Reference external folders
 
 |Symbol(s)|Description|
 |:---:|---|
