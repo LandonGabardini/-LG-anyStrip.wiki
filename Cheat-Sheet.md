@@ -2,9 +2,9 @@
 
 ## Stage Indicators 1-9
 
-|Symbol(s)|Description|
-|:---:|---|
-|1, 2, 3 ...|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|1, 2, 3 ...|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|[PICKING YOUR OUTFIT](./1.-PICKING-YOUR-OUTFIT)|
 
 ```
 #RLV
