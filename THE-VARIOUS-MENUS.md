@@ -69,10 +69,10 @@ Use this menu to change the desired prefix for chat commands. The prefix must be
 
 The [LG] anyStrip supports four different user modes. In other words, it can respond to avatars trying to use it in four different ways:
 
-    'ONLY ME' - you have total privacy and are the only one who can access the [LG] anyStrip menu
-    'DON'T ASK' - only you and people who already have access, e.g. WHITELIST members, can use the device
-    'NORMAL' - you are being asked to clear anyone not yet permitted, see ALLOWING ACCESS
-    'PUBLIC' - anyone not on your BLACKLIST can access the device
+- 'ONLY ME' - you have total privacy and are the only one who can access the [LG] anyStrip menu
+- 'DON'T ASK' - only you and people who already have access, e.g. WHITELIST members, can use the device
+- 'NORMAL' - you are being asked to clear anyone not yet permitted, see ALLOWING ACCESS
+- 'PUBLIC' - anyone not on your BLACKLIST can access the device
 
 ### ALLOWING ACCESS
 
