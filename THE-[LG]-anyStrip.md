@@ -15,7 +15,7 @@ Concerning the placement inside your inventory, the [LG] anyStrip must not neces
 
 # ACCESS
 
-By default the 'Load Outfit' feature is only available to you. You can allow other user groups, such as members of your WHITELIST or even just anyone to load outfits, too. Please refer to chapter 3.4 to read more about the SETTINGS menu and user permissions.
+By default the 'Load Outfit' feature is only available to you. You can allow other user groups, such as members of your WHITELIST or even just anyone to load outfits, too. Please refer to chapter [THE VARIOUS MENUS](./THE-VARIOUS-MENUS) to read more about the SETTINGS menu and user permissions.
 
 > [!IMPORTANT]
 > For as long as you do not use the REPLACE CURRENT OUTFIT feature (see chapter 8), make sure you are in the nude when attaching the [LG] anyStrip.
