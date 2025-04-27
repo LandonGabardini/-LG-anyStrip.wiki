@@ -1,18 +1,3 @@
-
-Before we start, please note that to operate this gadget, you MUST activate RLV or RLVa in your viewer. If you don't know what RLV or RLVa is, if you're unsure whether your viewer supports it or how to activate it, please refer to the following information:
-
-https://wiki.catznip.com/index.php?title=Category:RLVa
-
-Your unique strippable outfits need to be organized within your #RLV folder. If you are unfamiliar with the #RLV folder, how to organize outfits in your #RLV folder or have never heard of links, please refer to the following blog. Please note this resource contains some basic and also more detailed information concerning the #RLV folder as a whole - not ALL of this is required to use your [LG] anyStrip.
-
-https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/
-
-=== (tl;dr) == TOO LONG; DIDN'T READ ===
-
-DO I NEED TO READ IT ALL?
-
-No, you certainly don't. Reading chapter 1. and 2. of this README will suffice for the beginning. The 3rd chapter regarding the menu is pretty much self explanatory and everything else is details. But as you build more complex outfits, chapters 4-8 will become more important and make things way more interesting!
-
 TABLE OF CONTENTS
 =========================
 
@@ -27,3 +12,17 @@ TABLE OF CONTENTS
 
 A. TROUBLESHOOTING
 B. FREQUENTLY ASKED QUESTIONS
+
+Before we start, please note that to operate this gadget, you MUST activate RLV or RLVa in your viewer. If you don't know what RLV or RLVa is, if you're unsure whether your viewer supports it or how to activate it, please refer to the following information:
+
+https://wiki.catznip.com/index.php?title=Category:RLVa
+
+Your unique strippable outfits need to be organized within your #RLV folder. If you are unfamiliar with the #RLV folder, how to organize outfits in your #RLV folder or have never heard of links, please refer to the following blog. Please note this resource contains some basic and also more detailed information concerning the #RLV folder as a whole - not ALL of this is required to use your [LG] anyStrip.
+
+https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/
+
+=== (tl;dr) == TOO LONG; DIDN'T READ ===
+
+DO I NEED TO READ IT ALL?
+
+No, you certainly don't. Reading chapter 1. and 2. of this README will suffice for the beginning. The 3rd chapter regarding the menu is pretty much self explanatory and everything else is details. But as you build more complex outfits, chapters 4-8 will become more important and make things way more interesting!
