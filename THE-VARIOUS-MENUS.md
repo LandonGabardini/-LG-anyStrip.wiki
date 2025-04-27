@@ -2,7 +2,7 @@ You can make the MAIN menu appear by clicking the invisible prim object attached
 
 The menus are separated into four sections: MAIN, ACCESSORIES, OUTFITS and SETTINGS. You, as the wearer of the [LG] anyStrip have access to all menus. Other users may or may not have access depending on your setup, though the SETTINGS menu is off limits to everyone except you.
 
-# MAIN MENU 
+# MAIN
 
 The MAIN menu can be used to switch from one outfit stage to another (Strip me/Dress me), or to jump to the first or the last stage of your strippable outfit immediately (Remove all/Add all). Depending on the current stage of your selected outfit and the permissions set for different types of users, some of those options may not be visible.
 
@@ -16,7 +16,7 @@ The LOAD OUTFIT button opens a menu browsing the contents of your #RLV folder to
 
 Last but not least, the SETTINGS button takes you to the SETTINGS menu, where you can adjust who has access, what they can do, as well as other options, such as how far away people can be to use the [LG] anyStrip.
 
-# ACCESSORIES MENU
+# ACCESSORIES
 
 An outfit designed to work with the [LG] anyStrip removes and adds stages in a fixed order. Sometimes you may want to be able to add or remove particular items regardless of the rest of the sequence. The ACCESSORIES menu allows you to add/remove any of the items you configured as accessories, to browse through sub-folders and even list all currently worn accessories.
 
@@ -24,13 +24,13 @@ As of version 4.5 any accessories folder without nested sub-folders may also sho
 
 NOTE: For more information on how to set up accessories, please refer to chapter 4.) ACCESSORIES.
 
-# LOAD OUTFIT MENU
+# LOAD OUTFIT
 
 Since version 3.0 the [LG] anyStrip supports loading other strippable outfits. Use this menu to change between your various outfits. Outfits become even more flexible and sophisticated when using the full set of features supported by the [LG] anyStrip - see chapter 4. and beyond.
 
 NOTE: When working with a large number of outfit folders, you may hit RLV limitations and a warning message may occur in local chat. You can sort sort your outfit folders into sub-folders, like "Dresses", "Skirts", "Swimwear" etc. to work around such limits.
 
-# SETTINGS MENU
+# SETTINGS
 
 The SETTINGS menu allows you to control who can use your [LG] anyStrip, what they can do and a few other settings. Use the WHITELIST menu to manage users with constant access to your [LG] anyStrip. The GUESTS menu is used to manage avatars with non-permanent access, either those you granted temporary access or when your device's user mode is set to PUBLIC. Avatars in your BLACKLIST menu are prevented from using the [LG] anyStrip.
 
@@ -88,7 +88,7 @@ If your gadget is set to PUBLIC, everyone - with the exception of people who've 
     c. a relog occurs or
     d. you cross or teleport into another region
 
-## ACCESSORIES
+## ACCESSORIES SETTINGS
 
 In the Accessories settings you can specify whether the actual Accessories dialog should initially display ALL accessories and accessories folders or whether it should show only currently WORN accessories. You can switch between the two views in the accessory menu afterwards.
 
