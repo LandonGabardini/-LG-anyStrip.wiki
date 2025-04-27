@@ -6,7 +6,7 @@ The menus are separated into four sections: MAIN, ACCESSORIES, OUTFITS and SETTI
 
 The MAIN menu can be used to switch from one outfit stage to another (Strip me/Dress me), or to jump to the first or the last stage of your strippable outfit immediately (Remove all/Add all). Depending on the current stage of your selected outfit and the permissions set for different types of users, some of those options may not be visible.
 
-The ACCESSORIES button allows access to the ACCESORIES menu, where special items can be attached or detached individually.
+The ACCESSORIES button allows access to the ACCESSORIES menu, where special items can be attached or detached individually.
 
 The REFRESH button is used to refresh the current outfit stage, in case some items didn't attach or detach correctly, likely due to Sim lag. It does NOT respond to changes you make in the outfit's folder, like adding additional layers or accessories.
 
