@@ -29,4 +29,4 @@ https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/
 
 # DO I NEED TO READ IT ALL?
 
-No, you certainly don't. Reading the chapters [PICKING YOUR OUTFIT](./PICKING-YOUR-OUTFIT) and [THE [LG] anyStrip](./THE-%5BLG%5D-anyStrip) of this README will suffice for the beginning. The 3rd chapter regarding the menu is pretty much self explanatory and everything else is details. But as you build more complex outfits, chapters 4-8 will become more important and make things way more interesting!
+No, you certainly don't. Reading the chapters [PICKING YOUR OUTFIT](./1.-PICKING-YOUR-OUTFIT) and [THE [LG] anyStrip](./2.-THE-%5BLG%5D-anyStrip) of this README will suffice for the beginning. The 3rd chapter regarding the menu is pretty much self explanatory and everything else is details. But as you build more complex outfits, chapters 4-8 will become more important and make things way more interesting!
