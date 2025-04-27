@@ -78,10 +78,10 @@ The [LG] anyStrip supports four different user modes. In other words, it can res
 
 If your [LG] anyStrip's user mode is set to NORMAL, a user clicking the invisible part of the [LG] anyStrip while attached will cause you to see a confirmation dialog. You'll see who wishes to access your gadget and are being presented with four choices:
 
-    'YES, ALWAYS' - will add the user to your WHITELIST and grant them permission to strip you,
-    'OK, FOR NOW' - will give them temporary access for the time being*,
-    'NOT NOW' - will ignore the user's request, but allow you to decide again if the user tries another time and finally
-    'NO, NEVER' - rejects the user's requests and adds him or her to your BLACKLIST. Once a user is on the BLACKLIST, they will not be able to strip you and you won't see a confirmation dialog if they try to again.
+- 'YES, ALWAYS' - will add the user to your WHITELIST and grant them permission to strip you,
+- 'OK, FOR NOW' - will give them temporary access for the time being*,
+- 'NOT NOW' - will ignore the user's request, but allow you to decide again if the user tries another time and finally
+- 'NO, NEVER' - rejects the user's requests and adds him or her to your BLACKLIST. Once a user is on the BLACKLIST, they will not be able to strip you and you won't see a confirmation dialog if they try to again.
 
 If your gadget is set to PUBLIC, everyone - with the exception of people who've been blacklisted prior - can strip you. So you might want to be careful about this setting.
 
