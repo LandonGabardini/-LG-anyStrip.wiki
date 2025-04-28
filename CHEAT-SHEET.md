@@ -153,4 +153,5 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
         |__ @ Gag
                 My Gag (link)
 ```
-
+> [!NOTE]
+> It is - in theory - possible to also include strip stages (see chapter [PICKING YOUR OUTFIT](./1.-PICKING-YOUR-OUTFIT)) in a shared accessories folder. And - in theory - it would allow to created nested folder structures (included folders containing other included folders, etc.), which can be useful in scenarios where a user has a great number of avatars or avatar components, such as various different mesh bodies and mesh heads. However, it is not recommended to do so unless you know what you're doing. It may obfuscate the outfit structure and lead to issues loading outfits. 
