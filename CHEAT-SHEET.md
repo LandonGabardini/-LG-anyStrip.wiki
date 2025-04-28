@@ -160,6 +160,12 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
 
 ## Private Folders
 
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders))|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
+
 ## Single-Choice Folders
 
 ## Exclusive Folders
