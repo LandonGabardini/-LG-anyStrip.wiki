@@ -94,8 +94,9 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
                 My Mesh Head (link)
                 Skin (link)
                 Eyes (link)
-                ...```
+                ...
         ...
+```
 
 The above example `1-* Nude` causes the [LG] anyStrip to replace the current outfit entirely with the contents of the `Example Outfit`.
 
