@@ -73,3 +73,35 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
         |__Evas - Pants (link)
     |__...
 ```
+
+## Replace Current Outfit
+
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|* |Replace the entire previously worn outfit before attaching items of the new outfit. Very similar to SL's Replace Current Outfit feature in the inventory. Be sure to include all parts of your base avatar in the folder.|[REPLACE&nbsp;OUTFIT](./8.-REPLACE-THE-CURRENT-OUTFIT)|
+|**SYNTAX**|`<layer number>-*<blank><layer name>]`||
+||`<layer number>-*<blank>\<folder 01>[\<folder 02>\..]`||
+|**EXAMPLE**|`1-* Base Avatar`||
+||`1-* \Avatars\Curvy`||
+
+```
+#RLV
+|__Stripper outfits
+    |__Example Outfit.strip
+        |__...
+        |__4 \Clothes\Evas Pants
+            |__Evas - Pants (link)
+        |__...
+```
+
+The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pants` folder
+
+```
+#RLV
+|__...
+|__Clothes
+    |__...
+    |__Evas Pants
+        |__Evas - Pants (link)
+    |__...
+```
