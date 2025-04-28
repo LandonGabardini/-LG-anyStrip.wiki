@@ -124,7 +124,7 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
 > [!TIP]
 > You can reference a base avatar folder located outside of the current outfit folder. This way you can use the same base avatar configuration for multiple outfits!
 
-## Include Shared Folders
+# Include Shared Folders
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
