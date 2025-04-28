@@ -113,7 +113,7 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
         Eyes (link)
         ...
 |__Stripper outfits
-    |__My First Outfit.strip
+    |__Example Outfit.strip
         |__1-* \Bodies\Curvy
 ```
 
