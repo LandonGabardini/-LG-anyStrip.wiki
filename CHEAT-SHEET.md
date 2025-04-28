@@ -88,20 +88,33 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 #RLV
 |__Stripper outfits
     |__Example Outfit.strip
-        |__...
-        |__4 \Clothes\Evas Pants
-            |__Evas - Pants (link)
-        |__...
-```
+        ...
+        |__1-* Nude
+                My Mesh Body (link)
+                My Mesh Head (link)
+                Skin (link)
+                Eyes (link)
+                ...```
+        ...
 
-The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pants` folder
+The above example `1-* Nude` causes the [LG] anyStrip to replace the current outfit entirely with the contents of the `Example Outfit`.
+
+> [!TIP]
+> Items that are shared between the current outfit and the outfit to be loaded will not be detached. This is why it is recommended to use linked items.
 
 ```
 #RLV
-|__...
-|__Clothes
-    |__...
-    |__Evas Pants
-        |__Evas - Pants (link)
-    |__...
+|__Bodies
+    |__Curvy
+        My Mesh Body (link)
+        My Mesh Head (link)
+        Skin (link)
+        Eyes (link)
+        ...
+|__Stripper outfits
+    |__My First Outfit.strip
+        |__1-* \Bodies\Curvy
 ```
+
+> [!TIP]
+> You can reference a base avatar folder located outside of the current outfit folder. This way you can use the same base avatar configuration for multiple outfits!
