@@ -80,7 +80,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|** * ** |Replace the entire previously worn outfit before attaching items of the new outfit. Very similar to SL's Replace Current Outfit feature in the inventory. Be sure to include all parts of your base avatar in the folder.|[REPLACE&nbsp;OUTFIT](./8.-REPLACE-THE-CURRENT-OUTFIT)|
+|__*__|Replace the entire previously worn outfit before attaching items of the new outfit. Very similar to SL's Replace Current Outfit feature in the inventory. Be sure to include all parts of your base avatar in the folder.|[REPLACE&nbsp;OUTFIT](./8.-REPLACE-THE-CURRENT-OUTFIT)|
 |**SYNTAX**|`<layer number>-*<blank><layer name>]`||
 ||`<layer number>-*<blank>\<folder 01>[\<folder 02>\..]`||
 |**EXAMPLE**|`1-* Base Avatar`||
