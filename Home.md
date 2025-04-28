@@ -3,6 +3,13 @@
 > _FOR THE TIME BEING, PLEASE REFER TO THE README INCLUDED IN THE PACKAGE,  
 > OR THE DOWNLOADABLE PDF MANUAL ON THE [LG] anyStrip MARKETPLACE PAGE_
 
+You may have seen strippable clothes before - this gadget however enables you to put together all kinds of different items from different creators and specify a step-by-step sequence in which those items can be stripped off you.
+
+Create as many outfits as you like. Each outfit can consist of two or more stages. Create highly sophisticated outfits with various layers subsequently removed and added as you or others are exploring!
+
+> [!IMPORTANT]
+> In order to operate this gadget, you MUST activate RLV or RLVa in your viewer!
+
 Before we start, please note that to operate this gadget, you MUST activate `RLV` or `RLVa` in your viewer. If you don't know what `RLV` (or `RLVa`) is, if you're unsure whether your viewer supports it or how to activate it, please refer to the following information:
 
 https://wiki.catznip.com/index.php?title=Category:RLVa
