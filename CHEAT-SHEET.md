@@ -48,8 +48,9 @@ TODO! #RLV
 |:---:|---|---|
 |\\ |Include a folder outside of the current outfit folder. The included folder can be used by multiple outfits. It avoids having to use redundant copies of items and allows to quickly update items across all outfits, if necessary.|[SHORTCUTS](./6.-SHORCUTS-TO-FREQUENTLY-USED-ITEMS)|
 |**SYNTAX**|`<layer number><blank>\<folder 01>[\<folder 02>\..]`||
-||`<on-layer number>-<off-layer number><blank><layer name>`||
-|**EXAMPLE**|`3-5 Bra`||
+||`<on-layer number>-<off-layer number><blank>\<folder 01>[\<folder 02>\..]`||
+|**EXAMPLE**|`3 \Clothes\Evas Pants`||
+||`3-5 \Clothes\Moonies Lace Bra`||
 
 ```
 #RLV
