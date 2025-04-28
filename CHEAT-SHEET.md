@@ -5,8 +5,9 @@
 |Symbol(s)|Description|See also|
 |:---:|---|---|
 |**1, 2, 3 ...**|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|[PICKING&nbsp;YOUR&nbsp;OUTFIT](./1.-PICKING-YOUR-OUTFIT)|
-|**SYNTAX**|`<layer number><blank><layer name>`|
-|**EXAMPLE**|`4 Pants`|
+|**SYNTAX**|`<layer number><blank><layer name>`||
+|**EXAMPLE**|`4 Pants`||
+
 ```
 #RLV
 |__Stripper outfits
@@ -23,6 +24,8 @@
 |Symbol(s)|Description|See also|
 |:---:|---|---|
 |-|To avoid clipping - meaning one item of clothing seemingly poking through one above it - items can be attached/detached as part of the sequence.|[CLIPPING](./5.-HOW-TO-DEAL-WITH-CLIPPING)|
+|**SYNTAX**|`<on-layer number>-<off-layer number><blank><layer name>`||
+|**EXAMPLE**|`3-5 Bra`||
 
 ```
 TODO! #RLV
@@ -31,8 +34,11 @@ TODO! #RLV
         |__...
         |__1 Nude
         |__...
-        |__4 Pants
-            |__Evas - Pants (link)
+        |__3-5 Bra
+            |__Moonie - Lace Bra (link)
+        |__...
+        |__5 Blouse
+            |__Evas - Pink Blouse (link)
         |__...
 ```
 
