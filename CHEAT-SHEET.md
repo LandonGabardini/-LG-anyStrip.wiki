@@ -162,18 +162,48 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders))|
+|**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders)|
 |**SYNTAX**|`~<blank><folder name>`||
 |**EXAMPLE**|`~ Jewellery`||
 
 ## Single-Choice Folders
 
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**$**| |[ ]()|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
+
 ## Exclusive Folders
 
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**&**| |[ ]()|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
+
 ## Pinned Folders
+
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**+**| |[ ]()|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
 
 # Accessories
 
 ## Attach on Load
 
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**#**| |[ ]()|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
+
 ## Attach later
+
+|Symbol(s)|Description|See also|
+|:---:|---|---|
+|**@**| |[ ]()|
+|**SYNTAX**|`~<blank><folder name>`||
+|**EXAMPLE**|`~ Jewellery`||
