@@ -128,19 +128,29 @@ The above example `1-* Nude` causes the [LG] anyStrip to replace the current out
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**!**|Strip layers are added in order of appearance and stripped in reverse. The layer having the lowest number is never stripped. Numbers may appear multiple times for different strip layers. Strip layers of the same number will be added and stripped at the same time.|[PICKING&nbsp;YOUR&nbsp;OUTFIT](./1.-PICKING-YOUR-OUTFIT)|
-|**SYNTAX**|`<layer number><blank><layer name>`||
-|**EXAMPLE**|`4 Pants`||
+|**!**|Include a folder outside of the current outfit folder. It can be used by multiple outfits.|[SHARED&nbsp;FOLDERS](./4.-ACCESSORIES#shared-accessories-folders)|
+|**SYNTAX**|`!<blank>\<folder 01>[\<folder 02>\..]`||
+|**EXAMPLE**|`! \Shared Accessories`||
 
 ```
 #RLV
+|__ Shared Accessories
+|   |__# Piercing
+|   |       My Piercing (link)
+|   |__@ Cocktail Glass
+|   |       My Cocktail Glass (link)
+|   |__@ Cellphone ...
+|   ...
 |__Stripper outfits
-    |__Example Outfit.strip
-        |__...
-        |__1 Nude
-        |__...
-        |__4 Pants
-            |__Evas - Pants (link)
-        |__...
+    |__My first outfit.strip
+        |__ ! \Shared Accessories
+        |__ # Cuffs
+        |       My Cuffs (link)
+        ...
+        |__2 Panties
+        |__3 Bra
+        ...
+        |__ @ Gag
+                My Gag (link)
 ```
 
