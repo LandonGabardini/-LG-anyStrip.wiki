@@ -13,7 +13,7 @@
 |__Stripper outfits
     |__Example Outfit.strip
         |__...
-        |__1 Nude
+        |__1 Base avatar
         |__...
         |__4 Pants
             |__Evas - Pants (link)
@@ -34,7 +34,7 @@
 |__Stripper outfits
     |__Example Outfit.strip
         |__...
-        |__1 Nude
+        |__1 Base avatar
         |__...
         |__3-5 Bra
             |__Moonie - Lace Bra (link)
@@ -92,7 +92,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 |__Stripper outfits
     |__Example Outfit.strip
         ...
-        |__1-* Nude
+        |__1-* Base avatar
                 My Mesh Body (link)
                 My Mesh Head (link)
                 Skin (link)
@@ -101,7 +101,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
         ...
 ```
 
-The above example `1-* Nude` causes the [LG] anyStrip to replace the current outfit entirely with the contents of the `Example Outfit`.
+The above example `1-* Base avatar` causes the [LG] anyStrip to replace the current outfit entirely with the contents of the `Example Outfit`.
 
 > [!TIP]
 > Items that are shared between the current outfit and the outfit to be loaded will not be detached. This is why it is recommended to use linked items.
