@@ -162,7 +162,7 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders)|
+|**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip. Can be useful to e.g. make HUDs easily accessible.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders)|
 |**SYNTAX**|`~<blank><folder name>`||
 |**EXAMPLE**|`~ Jewellery`||
 
@@ -192,9 +192,9 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**+**| |[ ]()|
-|**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**+**|Up to 3 accessories folders can be pinned to the main menu. Allows direct access to frequently used accessories folders. Suitable for public and private accessories folders.|[PINNED](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders)|
+|**SYNTAX**|`+<blank><folder name>`||
+|**EXAMPLE**|`+ Jewellery`||
 
 # Accessories
 
