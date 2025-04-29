@@ -1,3 +1,1 @@
-[Top](#)
-
-Copyright 2025
+[Top](#) Copyright 2025, Landon Gabardini
