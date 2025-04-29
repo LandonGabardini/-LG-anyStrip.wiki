@@ -174,13 +174,19 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |**SYNTAX**|`$<blank><folder name>`||
 |**EXAMPLE**|`$ Handbags`||
 
+> [!TIP]
+> Single choice folders can be extremely useful for a multiple accessories which should not be worn/attached at the same time, but are themselves optional, such as handbags, hats, necklaces.
+
 ## Exclusive Folders
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
 |**&**|Exactly one accessory that is part of a single choice folder can be worn / attached at the same time. A worn accessory CANNOT be removed by clicking it in the menu. One accessory can be swapped for another by clicking the desired accessory in the menu.|[EXCLUSIVE](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders)|
 |**SYNTAX**|`&<blank><folder name>`||
-|**EXAMPLE**|`& HAirstyles`||
+|**EXAMPLE**|`& Hairstyles`||
+
+> [!TIP]
+> Exclusive folders are supreme in situations where an accessory MUST be worn / attached at all times, but can be replaced by one similar. Consider hairstyles, for example.
 
 ## Pinned Folders
 
