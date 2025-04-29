@@ -196,6 +196,9 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |**SYNTAX**|`+<blank><folder name>`||
 |**EXAMPLE**|`+ Jewellery`||
 
+> [!TIP]
+> Prefixed for accessories folders can be combined. You can e.g. pin a private single-choice folder to the main menu by prefixing it `+~$`.
+
 # Accessories
 
 ## Attach on Load
