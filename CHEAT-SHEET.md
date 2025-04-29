@@ -170,17 +170,17 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**$**| |[ ]()|
-|**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**$**|None or at most one accessory that is part of a single choice folder can be worn / attached at the same time. A worn accessory can be removed by clicking it or the button `None` in the menu. One accessory can be swapped for another by clicking the desired accessory in the menu.|[SINGLE&nbsp;CHOICE](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders)|
+|**SYNTAX**|`$<blank><folder name>`||
+|**EXAMPLE**|`$ Handbags`||
 
 ## Exclusive Folders
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**&**| |[ ]()|
-|**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**&**|Exactly one accessory that is part of a single choice folder can be worn / attached at the same time. A worn accessory CANNOT be removed by clicking it in the menu. One accessory can be swapped for another by clicking the desired accessory in the menu.|[EXCLUSIVE](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders)|
+|**SYNTAX**|`&<blank><folder name>`||
+|**EXAMPLE**|`& HAirstyles`||
 
 ## Pinned Folders
 
