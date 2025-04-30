@@ -242,14 +242,14 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**#**| |[ ]()|
-|**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**#**|An accessory to be worn / attached at the time of loading an outfit.|[ ]()|
+|**SYNTAX**|`#<blank><folder name>`||
+|**EXAMPLE**|`# Necklace`||
 
 ## Attach later
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**@**| |[ ]()|
-|**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**@**|An accessory to be worn / attached at a later point via the accessory menu.|[ ]()|
+|**SYNTAX**|`@<blank><folder name>`||
+|**EXAMPLE**|`@ Glasses`||
