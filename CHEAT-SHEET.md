@@ -164,7 +164,24 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |:---:|---|---|
 |**~**|A private accessories folder. It will only be visible to the wearer of the [LG] anyStrip. Can be useful to e.g. make HUDs easily accessible.|[PRIVATE&nbsp;FOLDERS](./4.-ACCESSORIES#private-accessories-folders)|
 |**SYNTAX**|`~<blank><folder name>`||
-|**EXAMPLE**|`~ Jewellery`||
+|**EXAMPLE**|`~ Private`||
+
+```
+#RLV
+|   ...
+|__Stripper outfits
+    |__My first outfit.strip
+        |__ ~ HUDs
+            |__ # Body
+                    Bodymesh Classic HUD (link)
+            |__ # Head
+                    UvoX Head HUD (link)
+        |__ ...
+        ...
+        |__4 Pants
+        |__5 Blouse
+        ...
+```
 
 ## Single-Choice Folders
 
@@ -173,6 +190,23 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |**$**|None or at most one accessory that is part of a single choice folder can be worn / attached at the same time. A worn accessory can be removed by clicking it or the button `None` in the menu. One accessory can be swapped for another by clicking the desired accessory in the menu.|[SINGLE&nbsp;CHOICE](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders)|
 |**SYNTAX**|`$<blank><folder name>`||
 |**EXAMPLE**|`$ Handbags`||
+
+```
+#RLV
+|   ...
+|__Stripper outfits
+    |__My first outfit.strip
+        |__ $ Handbags
+            |__ # Ducci
+                    Ducci bag (link)
+            |__ # Bearsace
+                    Bearsace bag (link)
+            |__ ...
+        ...
+        |__4 Pants
+        |__5 Blouse
+        ...
+```
 
 > [!TIP]
 > Single choice folders can be extremely useful for a multiple accessories which should not be worn/attached at the same time, but are themselves optional, such as handbags, hats, necklaces.
