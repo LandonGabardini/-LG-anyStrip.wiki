@@ -183,6 +183,9 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
         ...
 ```
 
+> [!NOTE]
+> Accessories contained in private folders will also not be displayed in the `Worn` section in the accessories menu, if someone else is using the [LG] anyStrip.
+
 ## Single-Choice Folders
 
 |Symbol(s)|Description|See also|
