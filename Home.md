@@ -5,7 +5,7 @@
 
 # [LG] anyStrip
 
-**The [LG] anyStrip is a product in the world of [Second Life](https://www.secondlife.com/), created by Landon Gabardini. It is available via the [Second Life Marketplace](https://marketplace.secondlife.com/de-DE/stores/197307). This repository offers extensive feature documentation and additional resources.*
+*The [LG] anyStrip is a product in the world of [Second Life](https://www.secondlife.com/), created by Landon Gabardini. It is available via the [Second Life Marketplace](https://marketplace.secondlife.com/de-DE/stores/197307). This repository offers extensive feature documentation and additional resources.*
 
 # What it does
 
