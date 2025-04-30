@@ -1,6 +1,6 @@
 # Strip Layers
 
-## Layer numbering
+## Layer Numbering
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
@@ -44,7 +44,7 @@
         |__...
 ```
 
-## Reference external folders
+## Reuse external Folders
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
@@ -76,7 +76,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
     |__...
 ```
 
-## Replace Current Outfit
+## Replace current Outfit
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
@@ -124,7 +124,7 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 > [!TIP]
 > You can reference a base avatar folder located outside of the current outfit folder. This way you can use the same base avatar configuration for multiple outfits!
 
-# Include Shared Folders
+# Include shared Folders
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
