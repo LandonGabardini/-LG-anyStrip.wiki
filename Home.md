@@ -9,7 +9,9 @@
 
 # What it does
 
-You may have seen strippable clothes in Second Life before, but these are usually limited to individual outfits of single creators. While some of them offer neat ways to remove more and more of the outfit, it is difficult, if not impossible to mix them with normal clothes and create a more wholesome experience. The [LG] anyStrip however enables you to put together all kinds of different items from different creators and specify a step-by-step sequence in which those items can be stripped off you.
+You may have seen strippable clothes in Second Life before, but these are usually limited to individual outfits of single creators. While some of them offer neat ways to remove more and more of the outfit, it is difficult, if not impossible to mix them with normal clothes and create a more wholesome experience.
+
+The [LG] anyStrip however enables you to put together all kinds of different items from different creators and specify a step-by-step sequence in which those items can be stripped off you - no scripting involved.
 
 Create as many outfits as you like. Each outfit can consist of two or more stages. Create highly sophisticated outfits with various layers subsequently removed and added as you or others are exploring!
 
