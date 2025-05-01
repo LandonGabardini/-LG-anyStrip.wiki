@@ -39,9 +39,9 @@ IMPROVEMENTS
 NOTES
 - Included accessories folders must be prefixed '!', followed by a blank space!
 
-# [LG] anyStrip v4.4 HOTFIX (Jan. 2025)
+# [LG] anyStrip v4.4 (Jan. 2025)
 
-_Thx to G. Bailey_
+_HOTFIX - Thx to G. Bailey_
 
 IMPROVEMENTS
 - Outfits: Fixes an issue where clothes would not be removed when loading a new outfit
