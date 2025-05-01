@@ -16,7 +16,7 @@
         |__1 Base avatar
         |__...
         |__4 Pants
-                Evas - Pants (link)
+        |      Evas - Pants (link)
         |__...
 ```
 
@@ -37,10 +37,10 @@
         |__1 Base avatar
         |__...
         |__3-5 Bra
-                Moonie - Lace Bra (link)
+        |      Moonie - Lace Bra (link)
         |__...
         |__5 Blouse
-                Evas - Pink Blouse (link)
+        |      Evas - Pink Blouse (link)
         |__...
 ```
 
@@ -60,7 +60,7 @@
     |__Example Outfit.strip
         |__...
         |__4 \Clothes\Evas Pants
-                Evas - Pants (link)
+        |      Evas - Pants (link)
         |__...
 ```
 
@@ -72,7 +72,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 |__Clothes
     |__...
     |__Evas Pants
-            Evas - Pants (link)
+    |      Evas - Pants (link)
     |__...
 ```
 
@@ -93,11 +93,11 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
     |__Example Outfit.strip
         ...
         |__1-* Base avatar
-                My Mesh Body (link)
-                My Mesh Head (link)
-                Skin (link)
-                Eyes (link)
-                ...
+        |      My Mesh Body (link)
+        |      My Mesh Head (link)
+        |      Skin (link)
+        |      Eyes (link)
+        |__    ...
         ...
 ```
 
@@ -110,12 +110,12 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 #RLV
 |__Bodies
-    |__Curvy
-        My Mesh Body (link)
-        My Mesh Head (link)
-        Skin (link)
-        Eyes (link)
-        ...
+|   |__Curvy
+|       My Mesh Body (link)
+|       My Mesh Head (link)
+|       Skin (link)
+|       Eyes (link)
+|       ...
 |__Stripper outfits
     |__Example Outfit.strip
         |__1-* \Bodies\Curvy
@@ -172,10 +172,10 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |__Stripper outfits
     |__My first outfit.strip
         |__ ~ HUDs
-            |__ # Body
-                    Bodymesh Classic HUD (link)
-            |__ # Head
-                    UvoX Head HUD (link)
+        |   |__ # Body
+        |           Bodymesh Classic HUD (link)
+        |   |__ # Head
+        |           UvoX Head HUD (link)
         |__ ...
         ...
         |__4 Pants
@@ -200,11 +200,11 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |__Stripper outfits
     |__My first outfit.strip
         |__ $ Handbags
-            |__ # Ducci
-                    Ducci bag (link)
-            |__ # Bearsace
-                    Bearsace bag (link)
-            |__ ...
+        |   |__ # Ducci
+        |           Ducci bag (link)
+        |   |__ # Bearsace
+        |           Bearsace bag (link)
+        |   |__ ...
         ...
         |__4 Pants
         |__5 Blouse
@@ -228,11 +228,11 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |__Stripper outfits
     |__My first outfit.strip
         |__ & Hairstyles
-            |__ # True Magic (blonde)
-                    True - Magic (size L) (link)
-            |__ @ FOGO - Whisper (brunette)
-                    FOFO - Whisper (size L) (link)
-            |__ ...
+        |   |__ # True Magic (blonde)
+        |   |       True - Magic (size L) (link)
+        |   |__ @ FOGO - Whisper (brunette)
+        |   |       FOGO - Whisper (size L) (link)
+        |   |__ ...
         ...
         |__4 Pants
         |__5 Blouse
@@ -256,9 +256,9 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |__Stripper outfits
     |__My first outfit.strip
         |__ + Jewellery
-            |__ ...
+        |   |__ ...
         |__ +& Hairstyles
-            |__ ...
+        |   |__ ...
         |__ +~ HUDs
             |__ ...
         ...
