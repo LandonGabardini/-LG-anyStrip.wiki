@@ -222,6 +222,23 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |**SYNTAX**|`&<blank><folder name>`||
 |**EXAMPLE**|`& Hairstyles`||
 
+```
+#RLV
+|   ...
+|__Stripper outfits
+    |__My first outfit.strip
+        |__ & Hairstyles
+            |__ # True Magic (blonde)
+                    True - Magic (size L) (link)
+            |__ @ FOGO - Whisper (brunette)
+                    FOFO - Whisper (size L) (link)
+            |__ ...
+        ...
+        |__4 Pants
+        |__5 Blouse
+        ...
+```
+
 > [!TIP]
 > Exclusive folders are supreme in situations where an accessory MUST be worn / attached at all times, but can be replaced by one similar. Consider hairstyles, for example.
 
