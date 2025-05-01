@@ -242,7 +242,7 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**#**|An accessory to be worn / attached at the time of loading an outfit.|[ACCESSORIES](./4.-ACCESSORIES#create-accessories)|
+|**#**|An accessory to be worn / attached at the time of loading an outfit. Accessories can be attached / detached via the menu at any time.|[ACCESSORIES](./4.-ACCESSORIES#create-accessories)|
 |**SYNTAX**|`#<blank><folder name>`||
 |**EXAMPLE**|`# Necklace`||
 
@@ -250,6 +250,6 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 |Symbol(s)|Description|See also|
 |:---:|---|---|
-|**@**|An accessory to be worn / attached at a later point via the accessory menu.|[ACCESSORIES](./4.-ACCESSORIES#create-accessories)|
+|**@**|An accessory to be worn / attached at a later point via the accessory menu. Accessories can be attached / detached via the menu at any time.|[ACCESSORIES](./4.-ACCESSORIES#create-accessories)|
 |**SYNTAX**|`@<blank><folder name>`||
 |**EXAMPLE**|`@ Glasses`||
