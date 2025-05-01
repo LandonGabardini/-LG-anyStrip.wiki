@@ -250,6 +250,25 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 |**SYNTAX**|`+<blank><folder name>`||
 |**EXAMPLE**|`+ Jewellery`||
 
+```
+#RLV
+|   ...
+|__Stripper outfits
+    |__My first outfit.strip
+        |__ + Jewellery
+            |__ ...
+        |__ +& Hairstyles
+            |__ ...
+        |__ +~ HUDs
+            |__ ...
+        ...
+        |__4 Pants
+        |__5 Blouse
+        ...
+```
+
+The above example will create three new buttons on the main menu - `Handbags`, `Hairstyles` and `HUDs`. Note that the symbols `$`, `&` and `~` can be combined to create a unique user experience. In this example, the button `HUDs` will only be visible to you as the [LG] anyStrip's owner, due to the prefix `~` which renders this folder *private*.
+
 > [!TIP]
 > Prefixes for accessories folders can be combined. You can e.g. pin a private single-choice folder to the main menu by prefixing it `+~$`.
 
