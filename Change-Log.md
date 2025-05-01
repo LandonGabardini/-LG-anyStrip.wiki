@@ -13,7 +13,7 @@ IMPROVEMENTS
 - Accessories: Fixes an issue where single-choice / exclusive accessory settings were not inherited properly
 - Accessories: Buttons 'Add all' and 'None' only displayed where applicable 
 
-# [LG] anyStrip 4.6 (April 2025)
+# [LG] anyStrip 4.6 (Apr. 2025)
 
 NEW FEATURES
 - General: Supports new chat command 'reset' (with channel & prefix)
@@ -26,7 +26,7 @@ IMPROVEMENTS
 - General: Eliminated duplicate channel info on first attach / script reset
 - General: Reduced number of RLV commands when replacing outfits
 
-# [LG] anyStrip v4.5 (March 2025)
+# [LG] anyStrip v4.5 (Mar. 2025)
 
 NEW FEATURES
 - Add all / Remove all buttons in accessory menus without further sub-folders
@@ -39,13 +39,15 @@ IMPROVEMENTS
 NOTES
 - Included accessories folders must be prefixed '!', followed by a blank space!
 
-# [LG] anyStrip v4.4 HOTFIX (January 2025, Thx to G. Bailey)
+# [LG] anyStrip v4.4 HOTFIX (Jan. 2025)
+
+_Thx to G. Bailey_
 
 IMPROVEMENTS
 - Outfits: Fixes an issue where clothes would not be removed when loading a new outfit
 - Outfits: Clicking the 'Up' button in the 'Load Outfit' menu would at times open the wrong folder
 
-# [LG] anyStrip v4.3 (December 2024)
+# [LG] anyStrip v4.3 (Dec. 2024)
 
 NEW FEATURES
 - No-RLV: A dialog is displayed when RLV is not active (oops)
@@ -56,7 +58,7 @@ IMPROVEMENTS
 - General: Object root path updated on attach and login now
 - Settings: Menu 'Other' renamed to 'Guests' to clarify meaning
 
-# [LG] anyStrip v4.2 (October 2024)
+# [LG] anyStrip v4.2 (Oct. 2024)
 
 NEW FEATURES
 - Accessories: Folder and accessory names listed in dialog messages
@@ -66,7 +68,7 @@ IMPROVEMENTS
 - MENUS: Optimized menu performance, especially in busy areas
 - Updated README notecard and PDF
 
-# [LG] anyStrip v4.1 (August 2024)
+# [LG] anyStrip v4.1 (Aug. 2024)
 
 NEW FEATURES
 - Settings: Chat command to add white- & blacklist users via UUID (see README)
@@ -78,7 +80,7 @@ IMPROVEMENTS
 - Fixes an issue where module caches weren't cleared when changing the authentication mode
 - Aligned Settings menu with other menus, introducing Main & Up buttons
 
-# [LG] anyStrip v4.0 (March 2024)
+# [LG] anyStrip v4.0 (Mar. 2024)
 
 NEW FEATURES
 - General: Completely rewritten from the ground up
