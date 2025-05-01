@@ -16,7 +16,7 @@
         |__1 Base avatar
         |__...
         |__4 Pants
-            |__Evas - Pants (link)
+                Evas - Pants (link)
         |__...
 ```
 
@@ -37,10 +37,10 @@
         |__1 Base avatar
         |__...
         |__3-5 Bra
-            |__Moonie - Lace Bra (link)
+                Moonie - Lace Bra (link)
         |__...
         |__5 Blouse
-            |__Evas - Pink Blouse (link)
+                Evas - Pink Blouse (link)
         |__...
 ```
 
@@ -60,7 +60,7 @@
     |__Example Outfit.strip
         |__...
         |__4 \Clothes\Evas Pants
-            |__Evas - Pants (link)
+                Evas - Pants (link)
         |__...
 ```
 
@@ -72,7 +72,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 |__Clothes
     |__...
     |__Evas Pants
-        |__Evas - Pants (link)
+            Evas - Pants (link)
     |__...
 ```
 
