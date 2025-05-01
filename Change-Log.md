@@ -1,0 +1,188 @@
+# [LG] anyStrip 4.7 (Beta)
+
+NEW FEATURES
+- Settings: Help button in Settings links to Wiki page (work in progress)
+- Wiki: Replaces README / PDF manual
+- Accessories: Pin up to 3 accessories folders to the main menu using the '+'-symbol
+- Accessories: Accessories folder prefixes (+, ~) can now be combined with $ or &
+
+IMPROVEMENTS
+- Wiki: New "cheat sheet" table to clarify use of prefixes, etc.
+- General: Fixes an issue when someone touches the object without an active outfit
+- Accessories: Fixes an issue with announcing added/removed accessories in an 'Exclusive' folder
+- Accessories: Fixes an issue where single-choice / exclusive accessory settings were not inherited properly
+- Accessories: Buttons 'Add all' and 'None' only displayed where applicable 
+
+# [LG] anyStrip 4.6 (April 2025)
+
+NEW FEATURES
+- General: Supports new chat command 'reset' (with channel & prefix)
+- Accessories: 'Exclusive' accessories folders with one, permanently attached accessory
+
+IMPROVEMENTS
+- Outfits: Fixes an issue where duplicate folders in outfit would cause outfit not to load
+- Outfits: Attempts to improve an issue with body BOM layers not loading. Does NOT address viewer RLV BOM layer rendering bug though.
+- General: Improved communication between scripts to reduce memory and increase speed
+- General: Eliminated duplicate channel info on first attach / script reset
+- General: Reduced number of RLV commands when replacing outfits
+
+# [LG] anyStrip v4.5 (March 2025)
+
+NEW FEATURES
+- Add all / Remove all buttons in accessory menus without further sub-folders
+- Configure accessories folders so attaching an accessory removes all others from this folder
+
+IMPROVEMENTS
+- Rewritten the entire Outfit and Accessory scripts
+- Accessories shared between two replaceable outfits now remain attached
+
+NOTES
+- Included accessories folders must be prefixed '!', followed by a blank space!
+
+# [LG] anyStrip v4.4 HOTFIX (January 2025, Thx to G. Bailey)
+
+IMPROVEMENTS
+- Outfits: Fixes an issue where clothes would not be removed when loading a new outfit
+- Outfits: Clicking the 'Up' button in the 'Load Outfit' menu would at times open the wrong folder
+
+# [LG] anyStrip v4.3 (December 2024)
+
+NEW FEATURES
+- No-RLV: A dialog is displayed when RLV is not active (oops)
+- Settings: Specify whether Accessories should display WORN items first
+- Outfits: Wearer is notified when someone else is loading an outfit
+
+IMPROVEMENTS
+- General: Object root path updated on attach and login now
+- Settings: Menu 'Other' renamed to 'Guests' to clarify meaning
+
+# [LG] anyStrip v4.2 (October 2024)
+
+NEW FEATURES
+- Accessories: Folder and accessory names listed in dialog messages
+
+IMPROVEMENTS
+- RLV: Less RLV statements for increased performance
+- MENUS: Optimized menu performance, especially in busy areas
+- Updated README notecard and PDF
+
+# [LG] anyStrip v4.1 (August 2024)
+
+NEW FEATURES
+- Settings: Chat command to add white- & blacklist users via UUID (see README)
+- Accessories: Accessories with the same names within identical folder structures are replaced
+
+IMPROVEMENTS
+- Fixes an issue where selected path was forgotten when re-attaching the object
+- Fixes an issue where temporary users weren't reset after e.g. region change
+- Fixes an issue where module caches weren't cleared when changing the authentication mode
+- Aligned Settings menu with other menus, introducing Main & Up buttons
+
+# [LG] anyStrip v4.0 (March 2024)
+
+NEW FEATURES
+- General: Completely rewritten from the ground up
+- General: Fully compatible with v3.x outfits
+- General: Supports chat commands, such as menu, stripme, dressme, removeall, addall, refresh (with channel & prefix)
+- Accessories: now supporting folders and sub-folders
+- Accessories: 'Worn' button displays all currently worn accessories
+- Accessories: private accessories folders for you only - e.g. for HUDs
+- Outfit: private outfit folders and outfits for you only - e.g. special outfits
+- Settings: No more anystrip.cfg notecard, all settings can be done via menu
+- Settings: Specify range at which others can touch the [LG] anyStrip
+- Settings: Set a channel for chat commands
+- Settings: New user modes 'only me' (only you have access), 'don't ask' (only you and people with existing permissions have access)
+- Settings: Set specific permissions for whitelisted and other users
+
+# [LG] anyStrip v3.0
+
+NEW FEATURES
+- General: [LG] anyStrip now supports loading outfits
+- General: a person needs to be within range to touch
+- Configuration: allow others to load outfits, too
+- Configuration: touch range can be adjusted (20: default, 0: unlimited)
+IMPROVEMENTS
+- Improved menu speeds
+- More consistent menu button placement
+- Memory Optimization in main script 
+- Only one copy of [LG] anyStrip required
+
+# [LG] anyStrip v2.4
+
+NEW FEATURES
+- General: Open menu via /1xyanystrip in chat (xy = first two letters of username)
+- Setup: Choose custom channel and prefix via anystrip.cfg notecard
+BUG FIXES
+- Accessories: Clicking Accessories shows an error when outfit contains no accessories
+
+# [LG] anyStrip v2.3
+
+NEW FEATURES
+- Accessories: Notifies user when another person adds/removes an accessory
+- Accessories: Supports shared accessories folders
+
+IMPROVEMENTS
+- Main Menu: Now displays access level in main menu
+- Memory: More memory for sophisticated outfits by using 2 scripts
+- Accessories: Now supports more than 9 accessories
+- Accessories: Improved menu button placement
+
+# [LG] anyStrip v2.2
+
+NEW FEATURES
+- Accessories: Folders beginning with # will be added initially, but can be removed and added again individually afterwards in any desired order. In the same fashion, folders beginning with @ will not be added initially, but can be added and removed again later individually at any desired outfit state.
+
+IMPROVEMENTS
+- Menu re-appears after reset
+- Clarified section II and IV in the README document
+- Better memory management
+
+# [LG] anyStrip v2.1
+
+NEW FEATURES
+- Add Avatar Key (UUID) to Whitelist/Blacklist via menu
+- New Single Access mode, allows only a single action (strip/dress)
+- Check if Root folder contains Comma(s) and warn Owner
+
+IMPROVEMENTS
+- Changed Temporary User Management. Users now remain authorized until Owner detaches the anyStrip, changes regions or clears temp list
+- Temporary and Single Access mode users can no longer remove/add all items at once
+- Notifies Owner after giving Temporary or Single Access permissions
+- Improved Memory handling
+- Sped up Initialisation
+- Fixed a bug with list of Temporary users
+- Fixed a bug where Public Access wasn't reset if setting was removed from the Notecard 
+
+# [LG] anyStrip v2.0
+
+- ATTENTION! Incompatible with versions 1.x!
+- Reading outfit configuration from inventory
+- New notecard name 'anystrip.cfg'
+- Improved memory handling
+- Updated README
+
+# [LG] anyStrip v1.6
+
+- Skipping outfit refresh on login
+- Warning user when folder names correspond to HUD attachment points (e.g. top, bottom..)
+
+# [LG] anyStrip v1.5
+
+- New 'temporary' access mode
+- Memory improvements
+- Fixed smaller issues
+- Updated README
+
+# [LG] anyStrip v1.4
+
+- Introduced Demo version
+- Minor memory improvement
+- Introduced delay on login to restore outfit
+
+# [LG] anyStrip v1.3
+
+- Improved replace outfit feature
+
+# [LG] anyStrip v1.2
+
+- First public release
