@@ -211,9 +211,10 @@ Now that all three major components are present, an avatar can be included in an
 |__ ...
 :
 ```
+By just including one line, all the elements of the avatar are being loaded: The mesh body&  head as well as add-ons, all related accessories and HUDs and so forth. Of course these are only the basics, but you can extend this model further and further to include all kinds of things across all your various avatars.
 
 > [!NOTE]
-> Outfits employ the normal numbering pattern `1, 2, 3, ..`. However, as the individual avatars are essentially handling the smallest layer number (e.g. `1-* Perky Petite`), there is no need for a `1 Base avatar` folder anymore and additional strip layers start with the number `2` now.
+> Outfits employ the normal numbering pattern `1, 2, 3, ..`. However, as the individual avatars includes (e.g. `! \Avatars\Perky Petite`) are essentially handling the smallest layer number (e.g. `1-* Perky Petite`), there is no need for a `1 Base avatar` folder anymore and additional strip layers start with the number `2` now. Any additional non-strippable items, e.g. a fixed hairstyle, would still use layer `1`, e.g.: `1 True Whisper Blonde`. 
 
 # Advantages
 
