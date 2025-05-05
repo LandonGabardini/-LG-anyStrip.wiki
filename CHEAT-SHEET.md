@@ -93,16 +93,16 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 ```
 
 #RLV
-|__Stripper outfits
-    |__Example Outfit.strip
-        ...
-        |__1-* Base avatar
-        |      My Mesh Body (link)
-        |      My Mesh Head (link)
-        |      Skin (link)
-        |      Eyes (link)
-        |__    ...
-        ...
+|__ Stripper outfits
+|   |__ Example Outfit.strip
+|   |   |__ ...
+|   |   |__ 1-* Base avatar
+|   |   |       My Mesh Body (link)
+|   |   |       My Mesh Head (link)
+|   |   |       Skin (link)
+|   |   |       Eyes (link)
+|   |   |__ ...
+:   :
 ```
 
 The above example `1-* Base avatar` causes the [LG] anyStrip to replace the current outfit entirely with the contents of the `Example Outfit`.
@@ -113,16 +113,18 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 
 #RLV
-|__Bodies
-|   |__Curvy
-|       My Mesh Body (link)
-|       My Mesh Head (link)
-|       Skin (link)
-|       Eyes (link)
-|       ...
+|__ Bodies
+|   |__ Curvy
+|           My Mesh Body (link)
+|           My Mesh Head (link)
+|           Skin (link)
+|           Eyes (link)
+|           ...
+:
 |__Stripper outfits
-    |__Example Outfit.strip
-        |__1-* \Bodies\Curvy
+|   |__Example Outfit.strip
+|   |   |__1-* \Bodies\Curvy
+:   :   :
 ```
 
 > [!TIP]
@@ -139,23 +141,25 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 #RLV
 |__ Shared Accessories
-|   |__# Piercing
+|   |__ # Piercing
 |   |       My Piercing (link)
-|   |__@ Cocktail Glass
+|   |__ @ Cocktail Glass
 |   |       My Cocktail Glass (link)
-|   |__@ Cellphone ...
+|   |__ @ Cellphone ...
 |   ...
-|__Stripper outfits
-    |__My first outfit.strip
-        |__ ! \Shared Accessories
-        |__ # Cuffs
-        |       My Cuffs (link)
-        ...
-        |__2 Panties
-        |__3 Bra
-        ...
-        |__ @ Gag
-                My Gag (link)
+:
+|__ Stripper outfits
+|   |__ My first outfit.strip
+|   |   |__ ! \Shared Accessories
+|   |   |__ # Cuffs
+|   |   |       My Cuffs (link)
+|   |   ...
+|   |   |__ 2 Panties
+|   |   |__ 3 Bra
+|   |   ...
+|   |   |__ @ Gag
+|   |           My Gag (link)
+:   :
 ```
 > [!NOTE]
 > It is - in theory - possible to also include strip stages (see chapter [PICKING YOUR OUTFIT](./1.-PICKING-YOUR-OUTFIT)) in a shared accessories folder. And - in theory - it would allow to created nested folder structures (included folders containing other included folders, etc.), which can be useful in scenarios where a user has a great number of avatars or avatar components, such as various different mesh bodies and mesh heads. However, it is not recommended to do so unless you know what you're doing. It may obfuscate the outfit structure and lead to issues loading outfits. 
@@ -173,18 +177,18 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 #RLV
 |   ...
-|__Stripper outfits
-    |__My first outfit.strip
-        |__ ~ HUDs
-        |   |__ # Body
-        |           Bodymesh Classic HUD (link)
-        |   |__ # Head
-        |           UvoX Head HUD (link)
-        |__ ...
-        ...
-        |__4 Pants
-        |__5 Blouse
-        ...
+|__ Stripper outfits
+|   |__ My first outfit.strip
+|   |   |__ ~ HUDs
+|   |   |   |__ # Body
+|   |   |           Bodymesh Classic HUD (link)
+|   |   |   |__ # Head
+|   |   |           UvoX Head HUD (link)
+|   |   |__ ...
+|   |   ...
+|   |   |__ 4 Pants
+|   |   |__ 5 Blouse
+:   :
 ```
 
 > [!NOTE]
