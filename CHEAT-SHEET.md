@@ -10,14 +10,15 @@
 
 ```
 #RLV
-|__Stripper outfits
-    |__Example Outfit.strip
-        |__...
-        |__1 Base avatar
-        |__...
-        |__4 Pants
-        |      Evas - Pants (link)
-        |__...
+|__ Stripper outfits
+|   |__ Example Outfit.strip
+|   |   |__ ...
+|   |   |__ 1 Base avatar
+|   |   |__ ...
+|   |   |__ 4 Pants
+|   |   |       Evas - Pants (link)
+|   |   |__ ...
+:   :
 ```
 
 ## Avoid Clipping
@@ -31,17 +32,18 @@
 ```
 
 #RLV
-|__Stripper outfits
-    |__Example Outfit.strip
-        |__...
-        |__1 Base avatar
-        |__...
-        |__3-5 Bra
-        |      Moonie - Lace Bra (link)
-        |__...
-        |__5 Blouse
-        |      Evas - Pink Blouse (link)
-        |__...
+|__ Stripper outfits
+|   |__ Example Outfit.strip
+|   |   |__ ...
+|   |   |__ 1 Base avatar
+|   |   |__ ...
+|   |   |__ 3-5 Bra
+|   |   |       Moonie - Lace Bra (link)
+|   |   |__...
+|   |   |__ 5 Blouse
+|   |   |       Evas - Pink Blouse (link)
+|   |   |__...
+:   :
 ```
 
 ## Reuse external Folders
@@ -56,12 +58,13 @@
 
 ```
 #RLV
-|__Stripper outfits
-    |__Example Outfit.strip
-        |__...
-        |__4 \Clothes\Evas Pants
-        |      Evas - Pants (link)
-        |__...
+|__ Stripper outfits
+|   |__ Example Outfit.strip
+|   |   |__ ...
+|   |   |__ 4 \Clothes\Evas Pants
+|   |   |       Evas - Pants (link)
+|   |   |__ ...
+:   :
 ```
 
 The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pants` folder
@@ -70,10 +73,11 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 #RLV
 |__...
 |__Clothes
-    |__...
-    |__Evas Pants
-    |      Evas - Pants (link)
-    |__...
+|   |__...
+|   |__Evas Pants
+|   |      Evas - Pants (link)
+|   |__...
+:
 ```
 
 ## Replace current Outfit
