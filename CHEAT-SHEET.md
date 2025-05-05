@@ -10,6 +10,7 @@
 
 ```
 #RLV
+|   ...
 |__ Stripper outfits
 |   |__ Example Outfit.strip
 |   |   |__ ...
@@ -32,6 +33,7 @@
 ```
 
 #RLV
+|   ...
 |__ Stripper outfits
 |   |__ Example Outfit.strip
 |   |   |__ ...
@@ -58,6 +60,7 @@
 
 ```
 #RLV
+|   ...
 |__ Stripper outfits
 |   |__ Example Outfit.strip
 |   |   |__ ...
@@ -93,6 +96,7 @@ The above line `4 \Clothes\Evas Pants` would load the contents of the `Evas Pant
 ```
 
 #RLV
+|   ...
 |__ Stripper outfits
 |   |__ Example Outfit.strip
 |   |   |__ ...
@@ -113,6 +117,7 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 
 #RLV
+|   ...
 |__ Bodies
 |   |__ Curvy
 |           My Mesh Body (link)
@@ -140,6 +145,7 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 
 ```
 #RLV
+|   ...
 |__ Shared Accessories
 |   |__ # Piercing
 |   |       My Piercing (link)
