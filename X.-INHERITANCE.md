@@ -11,7 +11,7 @@
 
 # Basic Idea
 
-Some people - certainly not me - have a number of distinct avatars, each differing in aspects such as shape, body and face skins, mesh body make and/or brand, mesh head make and/or brand and more. While it is easy in SL to save outfits including the avatar configuration, it is difficult to change aspects of an avatar across multiple outfits later on. This is where this technique comes in handy.
+Some people - certainly not me - have a number of distinct avatars, each differing in aspects such as shape, body and face skins, mesh body make and/or brand, mesh head make and/or brand and more. While it is easy in SL to save outfits including the avatar configuration, it is difficult to change aspects of an avatar and accessories associated with the different elements across multiple outfits later on. This is where this technique comes in handy.
 
 The way to achieve this is to separate the various components and put them together in a controlled fashion. A key element to achieve this are stacked *include* commands like `! \SomeFolder\FolderToIncluce`. The *include* command allows you to pull contents from another folder into your current folder.
 
