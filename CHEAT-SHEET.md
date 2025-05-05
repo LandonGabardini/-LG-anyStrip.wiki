@@ -205,18 +205,18 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 #RLV
 |   ...
-|__Stripper outfits
-    |__My first outfit.strip
-        |__ $ Handbags
-        |   |__ # Ducci
-        |           Ducci bag (link)
-        |   |__ # Bearsace
-        |           Bearsace bag (link)
-        |   |__ ...
-        ...
-        |__4 Pants
-        |__5 Blouse
-        ...
+|__ Stripper outfits
+|   |__ My first outfit.strip
+|   |   |__ $ Handbags
+|   |   |   |__ # Ducci
+|   |   |           Ducci bag (link)
+|   |   |   |__ # Bearsace
+|   |   |           Bearsace bag (link)
+|   |   |   |__ ...
+|   |   ...
+|   |   |__ 4 Pants
+|   |   |__ 5 Blouse
+:   :   
 ```
 
 > [!TIP]
@@ -233,18 +233,18 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 #RLV
 |   ...
-|__Stripper outfits
-    |__My first outfit.strip
-        |__ & Hairstyles
-        |   |__ # True Magic (blonde)
-        |   |       True - Magic (size L) (link)
-        |   |__ @ FOGO - Whisper (brunette)
-        |   |       FOGO - Whisper (size L) (link)
-        |   |__ ...
-        ...
-        |__4 Pants
-        |__5 Blouse
-        ...
+|__ Stripper outfits
+|   |__ My first outfit.strip
+|   |   |__ & Hairstyles
+|   |   |   |__ # True Magic (blonde)
+|   |   |   |       True - Magic (size L) (link)
+|   |   |   |__ @ FOGO - Whisper (brunette)
+|   |   |   |       FOGO - Whisper (size L) (link)
+|   |   |   |__ ...
+|   |   ...
+|   |   |__ 4 Pants
+|   |   |__ 5 Blouse
+:   :
 ```
 
 > [!TIP]
@@ -261,18 +261,18 @@ The above example `1-* Base avatar` causes the [LG] anyStrip to replace the curr
 ```
 #RLV
 |   ...
-|__Stripper outfits
-    |__My first outfit.strip
-        |__ + Jewellery
-        |   |__ ...
-        |__ +& Hairstyles
-        |   |__ ...
-        |__ +~ HUDs
-            |__ ...
-        ...
-        |__4 Pants
-        |__5 Blouse
-        ...
+|__ Stripper outfits
+|   |__ My first outfit.strip
+|   |   |__ + Jewellery
+|   |   |   |__ ...
+|   |   |__ +& Hairstyles
+|   |   |   |__ ...
+|   |   |__ +~ HUDs
+|   |       |__ ...
+:   :
+|   |   |__ 4 Pants
+|   |   |__ 5 Blouse
+:   :
 ```
 
 The above example will create three new buttons on the main menu - `Handbags`, `Hairstyles` and `HUDs`. Note that the symbols `$`, `&` and `~` can be combined to create a unique user experience. In this example, the button `HUDs` will only be visible to you as the [LG] anyStrip's owner, due to the prefix `~` which renders this folder *private*.
