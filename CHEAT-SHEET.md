@@ -48,6 +48,8 @@
 :   :
 ```
 
+In this example the `Bra` is added when the `Blouse` is removed (on step `5`). When stripping further down, the `Bra` is finally removed on step `3`. The whole process works also in reverse: When dressing up, the `Bra` is attached on step `3` and detached on step `5`, so it won't clip through the `Blouse`.
+
 ## Reuse external Folders
 
 |Symbol(s)|Description|See also|
