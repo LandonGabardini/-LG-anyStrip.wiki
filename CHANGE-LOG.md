@@ -1,4 +1,4 @@
-# [LG] anyStrip 4.7 (Beta)
+# [LG] anyStrip 4.7 (May 2025)
 
 NEW FEATURES
 - Settings: Help button in Settings links to Wiki page (work in progress)
