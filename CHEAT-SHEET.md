@@ -67,7 +67,6 @@ In this example the `Bra` is added when the `Blouse` is removed (on step `5`). W
 |   |__ Example Outfit.strip
 |   |   |__ ...
 |   |   |__ 4 \Clothes\Evas Pants
-|   |   |       Evas - Pants (link)
 |   |   |__ ...
 :   :
 ```
