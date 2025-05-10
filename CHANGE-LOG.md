@@ -94,7 +94,7 @@ NEW FEATURES
 - Settings: Specify [range](./3.-THE-VARIOUS-MENUS#range) at which others can touch the [LG] anyStrip
 - Settings: Set a [channel](./3.-THE-VARIOUS-MENUS#channel) for chat commands
 - Settings: New user modes [only me](./3.-THE-VARIOUS-MENUS#mode) (only you have access), 'don't ask' (only you and people with existing permissions have access)
-- Settings: Set specific [permissions](./3.-THE-VARIOUS-MENUS#mode) for whitelisted and other users
+- Settings: Set specific [permissions](./3.-THE-VARIOUS-MENUS#permissions) for whitelisted and other users
 
 # [LG] anyStrip v3.0
 
