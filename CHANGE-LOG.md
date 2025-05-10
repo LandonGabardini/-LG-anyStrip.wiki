@@ -29,7 +29,7 @@ IMPROVEMENTS
 # [LG] anyStrip v4.5 (Mar. 2025)
 
 NEW FEATURES
-- Add all / Remove all buttons in accessory menus without further sub-folders
+- Add all / Remove all [buttons](./3.-THE-VARIOUS-MENUS#accessories) in accessory menus without further sub-folders
 - Configure [accessories folders](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders) so attaching an accessory removes all others from this folder
 
 IMPROVEMENTS
