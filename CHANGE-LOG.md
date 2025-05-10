@@ -3,11 +3,11 @@
 NEW FEATURES
 - Settings: Help button in Settings links to Wiki page (work in progress)
 - Wiki: Replaces README / PDF manual
-- Accessories: Pin up to 3 accessories folders to the main menu using the '+'-symbol
+- Accessories: [Pin up to 3 accessories folders](./4.-ACCESSORIES#pinned-accessories-folders) to the main menu using the '+'-symbol
 - Accessories: Accessories folder prefixes (+, ~) can now be combined with $ or &
 
 IMPROVEMENTS
-- Wiki: New "cheat sheet" table to clarify use of prefixes, etc.
+- Wiki: New [Cheat Sheet](./CHEAT-SHEET) to clarify use of prefixes, etc.
 - General: Fixes an issue when someone touches the object without an active outfit
 - Accessories: Fixes an issue with announcing added/removed accessories in an 'Exclusive' folder
 - Accessories: Fixes an issue where single-choice / exclusive accessory settings were not inherited properly
@@ -16,8 +16,8 @@ IMPROVEMENTS
 # [LG] anyStrip 4.6 (Apr. 2025)
 
 NEW FEATURES
-- General: Supports new chat command 'reset' (with channel & prefix)
-- Accessories: 'Exclusive' accessories folders with one, permanently attached accessory
+- General: Supports new chat command [reset](./3.-THE-VARIOUS-MENUS#list-of-commands) (with channel & prefix)
+- Accessories: [Exclusive accessories folders](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders) with one, permanently attached accessory
 
 IMPROVEMENTS
 - Outfits: Fixes an issue where duplicate folders in outfit would cause outfit not to load
@@ -30,14 +30,14 @@ IMPROVEMENTS
 
 NEW FEATURES
 - Add all / Remove all buttons in accessory menus without further sub-folders
-- Configure accessories folders so attaching an accessory removes all others from this folder
+- Configure [accessories folders](./4.-ACCESSORIES#single-choice--exclusive-accessories-folders) so attaching an accessory removes all others from this folder
 
 IMPROVEMENTS
 - Rewritten the entire Outfit and Accessory scripts
 - Accessories shared between two replaceable outfits now remain attached
 
 NOTES
-- Included accessories folders must be prefixed '!', followed by a blank space!
+- [Included accessories folders](./CHEAT-SHEET#include-shared-folders) must be prefixed '!', followed by a blank space!
 
 # [LG] anyStrip v4.4 (Jan. 2025)
 
@@ -51,7 +51,7 @@ IMPROVEMENTS
 
 NEW FEATURES
 - No-RLV: A dialog is displayed when RLV is not active (oops)
-- Settings: Specify whether Accessories should display WORN items first
+- Settings: Specify whether [Accessories](./3.-THE-VARIOUS-MENUS#accessories-1) should display WORN items first
 - Outfits: Wearer is notified when someone else is loading an outfit
 
 IMPROVEMENTS
@@ -71,7 +71,7 @@ IMPROVEMENTS
 # [LG] anyStrip v4.1 (Aug. 2024)
 
 NEW FEATURES
-- Settings: Chat command to add white- & blacklist users via UUID (see README)
+- Settings: Chat command to add [white- & blacklist users](./3.-THE-VARIOUS-MENUS#list-of-commands) via UUID (see README)
 - Accessories: Accessories with the same names within identical folder structures are replaced
 
 IMPROVEMENTS
@@ -85,16 +85,16 @@ IMPROVEMENTS
 NEW FEATURES
 - General: Completely rewritten from the ground up
 - General: Fully compatible with v3.x outfits
-- General: Supports chat commands, such as menu, stripme, dressme, removeall, addall, refresh (with channel & prefix)
+- General: Supports [chat commands](./3.-THE-VARIOUS-MENUS#list-of-commands), such as menu, stripme, dressme, removeall, addall, refresh (with channel & prefix)
 - Accessories: now supporting folders and sub-folders
-- Accessories: 'Worn' button displays all currently worn accessories
-- Accessories: private accessories folders for you only - e.g. for HUDs
+- Accessories: [Worn](./3.-THE-VARIOUS-MENUS#accessories) button displays all currently worn accessories
+- Accessories: [private accessories folders](./CHEAT-SHEET#private-folders) for you only - e.g. for HUDs
 - Outfit: private outfit folders and outfits for you only - e.g. special outfits
 - Settings: No more anystrip.cfg notecard, all settings can be done via menu
-- Settings: Specify range at which others can touch the [LG] anyStrip
-- Settings: Set a channel for chat commands
-- Settings: New user modes 'only me' (only you have access), 'don't ask' (only you and people with existing permissions have access)
-- Settings: Set specific permissions for whitelisted and other users
+- Settings: Specify [range](./3.-THE-VARIOUS-MENUS#range) at which others can touch the [LG] anyStrip
+- Settings: Set a [channel](./3.-THE-VARIOUS-MENUS#channel) for chat commands
+- Settings: New user modes [only me](./3.-THE-VARIOUS-MENUS#mode) (only you have access), 'don't ask' (only you and people with existing permissions have access)
+- Settings: Set specific [permissions](./3.-THE-VARIOUS-MENUS#mode) for whitelisted and other users
 
 # [LG] anyStrip v3.0
 
