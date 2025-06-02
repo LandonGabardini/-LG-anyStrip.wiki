@@ -1,3 +1,12 @@
+# [LG] anyStrip 4.8 (June 2025)
+
+NEW FEATURES
+- Introducing [LG] anyStrip LITE: Advertisement message & no Accessories support
+
+IMPROVEMENTS
+- Only displays up to 24 agents on the sim list to prevent stack heap errors
+- Warning when no outfits are present
+
 # [LG] anyStrip 4.7 (May 2025)
 
 NEW FEATURES
