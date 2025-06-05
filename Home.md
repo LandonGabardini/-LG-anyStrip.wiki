@@ -1,3 +1,7 @@
+# Cheat Sheet
+
+Check out the [Cheat Sheet](./CHEAT-SHEET) to get an overview of all the ways the [LG] anyStrip can enhance your Second Life experience.
+
 > [!CAUTION]
 > _THIS IS STILL VERY MUCH WORK IN PROGRESS_  
 > _FOR THE TIME BEING, PLEASE ALSO REFER TO THE README INCLUDED IN THE PACKAGE,  
@@ -32,7 +36,3 @@ https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/
 # Do I need to read it all?
 
 No, you certainly don't. Reading the chapters [PICKING YOUR OUTFIT](./1.-PICKING-YOUR-OUTFIT) and [THE [LG] anyStrip](./2.-THE-%5BLG%5D-anyStrip) of this README will suffice for the beginning. The 3rd chapter [THE VARIOUS MENUS](./3.-THE-VARIOUS-MENUS) is pretty much self explanatory and everything else is details. But as you build more complex outfits, the other chapters will become more important and make things way more interesting!
-
-# Cheat Sheet
-
-Check out the [Cheat Sheet](./CHEAT-SHEET) to get an overview of all the ways the [LG] anyStrip can enhance your Second Life experience.
