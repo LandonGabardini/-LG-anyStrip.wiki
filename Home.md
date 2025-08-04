@@ -2,11 +2,6 @@
 
 Check out the [Cheat Sheet](./CHEAT-SHEET) to get an overview of all the ways the [LG] anyStrip can enhance your Second Life experience.
 
-> [!CAUTION]
-> _THIS IS STILL VERY MUCH WORK IN PROGRESS_  
-> _FOR THE TIME BEING, PLEASE ALSO REFER TO THE README INCLUDED IN THE PACKAGE,  
-> OR THE DOWNLOADABLE PDF MANUAL ON THE [LG] anyStrip MARKETPLACE WEBSITE_
-
 # [LG] anyStrip
 
 *The [LG] anyStrip is a product in the world of [Second Life](https://www.secondlife.com/), created by Landon Gabardini. It is available via the [Second Life Marketplace](https://marketplace.secondlife.com/de-DE/stores/197307). This repository offers extensive feature documentation and additional resources.*
