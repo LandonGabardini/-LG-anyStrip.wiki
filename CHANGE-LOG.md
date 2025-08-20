@@ -1,14 +1,15 @@
-# [LG] anyStrip 4.9 (soon)
+# [LG] anyStrip 4.9 (August 2025)
 
 NEW FEATURES
-- Single choice and exclusive accessories folders now include sub-folders
-- Accessories shared between two -simple- outfits remain attached during outfit change, too
+- Accessories: Single choice and exclusive accessories folders now include sub-folders
+- Accessories: Items shared between two -simple- outfits remain attached during outfit change, too
 
 IMPROVEMENTS
-- Fixes an issue with merged accessories folder permissions
-- Fixes an issue with 'Worn' button not returning to the first menu page
-- Replaced pipe symbol (|) in menu buttons by dot symbol (.) for readability
-- Replaced '■ Accessories' by 'Accessories' in main menu to make caption fit
+- Accessories: Fixes an issue with merged accessories folder permissions
+- Accessories: Fixes an issue with 'Worn' button not returning to the first menu page
+- General: Replaced pipe symbol (|) in menu buttons by dot symbol (.) for readability
+- General: Replaced '■ Accessories' by 'Accessories' in main menu to make caption fit
+- Outfits: New message when a folder contains no outfits or sub-folders
 
 # [LG] anyStrip 4.8 (June 2025)
 
