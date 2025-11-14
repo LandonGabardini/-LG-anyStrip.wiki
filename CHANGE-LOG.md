@@ -1,3 +1,12 @@
+# [LG] anyStrip 4.10 (Coming soon)
+
+NEW FEATURES
+- [AFK Mode](./3.-THE-VARIOUS-MENUS#afk-mode): Automatically reset outfit when recent users are out of range
+- General: Supports new chat command [accessories](./3.-THE-VARIOUS-MENUS#list-of-commands) (with channel & prefix)
+
+IMPROVEMENTS
+- Accessories: Fixes an issue removing all worn accessories simultaneously via the menu
+
 # [LG] anyStrip 4.9 (August 2025)
 
 NEW FEATURES
