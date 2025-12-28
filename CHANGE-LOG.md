@@ -1,3 +1,12 @@
+# [LG] anyStrip 4.11 (coming soon)
+
+NEW FEATURES
+- Accessories: Announces when entire accessories folders are added or removed
+- [Settings > Memory](./3.-THE-VARIOUS-MENUS#memory): Displays available memory per module
+
+IMPROVEMENTS
+- Outfits: Slightly reduces memory consumption allowing for more complex outfits
+
 # [LG] anyStrip 4.10 (November 2025)
 
 NEW FEATURES
