@@ -6,6 +6,7 @@ NEW FEATURES
 
 IMPROVEMENTS
 - Outfits: Slightly reduces memory consumption allowing for more complex outfits
+- README Notecard in Japanese - thanks to kåwðrï (kawori.writer)
 
 # [LG] anyStrip 4.10 (November 2025)
 
