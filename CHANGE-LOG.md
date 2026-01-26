@@ -1,4 +1,4 @@
-# [LG] anyStrip 4.11 (coming soon)
+# [LG] anyStrip 4.11 (January 2026)
 
 NEW FEATURES
 - Accessories: Announces when entire accessories folders are added or removed
