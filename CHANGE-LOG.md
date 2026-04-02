@@ -1,3 +1,12 @@
+# [LG] anyStrip 4.12 (Coming soon)
+
+NEW FEATURES
+- General: Introducing advanced caching to allow for more accessories (50+) and improved performance
+- [Settings > Memory](./3.-THE-VARIOUS-MENUS#memory): Displays available cache memory
+
+IMPROVEMENTS
+- [AFK Mode](./3.-THE-VARIOUS-MENUS#afk-mode): Fixes an issue where AFK reset was executed after default and not extended interval
+
 # [LG] anyStrip 4.11 (January 2026)
 
 NEW FEATURES
