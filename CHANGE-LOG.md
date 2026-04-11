@@ -1,7 +1,7 @@
 # [LG] anyStrip 4.12 (Coming soon)
 
 NEW FEATURES
-- General: Introducing advanced caching to allow for more accessories (50+) and improved performance
+- General: Introducing advanced caching to allow for more accessories (50+, tested up to 100) and improved performance
 - [Settings > Memory](./3.-THE-VARIOUS-MENUS#memory): Displays available cache memory
 
 IMPROVEMENTS
