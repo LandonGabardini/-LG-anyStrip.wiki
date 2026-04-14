@@ -1,4 +1,4 @@
-# [LG] anyStrip 4.12 (Coming soon)
+# [LG] anyStrip 4.12 (April 2026)
 
 NEW FEATURES
 - General: Introducing advanced caching to allow for more accessories (50+, tested up to 100) and improved performance
