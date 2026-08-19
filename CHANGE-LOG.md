@@ -1,3 +1,9 @@
+# [LG] anyStrip 4.13 (coming soon)
+
+IMPROVEMENTS
+- General: Maintenance update focusing on reducing memory footprint across all scripts
+- User Interface: Optimizing dialogs (blue windows) to accomodate for new Firestorm font
+
 # [LG] anyStrip 4.12 (April 2026)
 
 NEW FEATURES
