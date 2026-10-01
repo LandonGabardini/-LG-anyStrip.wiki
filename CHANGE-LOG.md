@@ -3,7 +3,7 @@
 IMPROVEMENTS
 - General: Maintenance update focusing on reducing memory footprint across all scripts
 - User Interface: Optimizing dialogs (blue windows) to accommodate for new Firestorm font
-- [Accessories](./4.-ACCESSORIES): Fixes and issue when non-wearer removes all worn accessories at once
+- [Accessories](./4.-ACCESSORIES): Fixes an issue when non-wearer removes all worn accessories at once
 
 # [LG] anyStrip 4.12 (April 2026)
 
