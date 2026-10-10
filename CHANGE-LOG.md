@@ -1,4 +1,4 @@
-# [LG] anyStrip 4.13 (coming soon)
+# [LG] anyStrip 4.13 (October 2026)
 
 IMPROVEMENTS
 - General: Maintenance update focusing on reducing memory footprint across all scripts
